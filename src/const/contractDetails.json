@@ -1,0 +1,66 @@
+{
+  "job_offer_letter": {
+    "title": "Job Offer Letter",
+    "shortDescription": "Official document offering employment to a candidate.",
+    "longDescription": "A Job Offer Letter is a formal document provided by an employer to a selected candidate. It outlines the position, compensation, joining date, and other employment terms.",
+    "sections": [
+      "Company Information",
+      "Candidate Details",
+      "Job Role & Responsibilities",
+      "Compensation Details",
+      "Joining Date & Location"
+    ]
+  },
+
+  "internship_offer_letter": {
+    "title": "Internship Offer Letter",
+    "shortDescription": "Confirmation letter for internship opportunity.",
+    "longDescription": "An Internship Offer Letter confirms the selection of a candidate for an internship program and specifies duration, stipend, and learning objectives.",
+    "sections": [
+      "Organization Details",
+      "Intern Role",
+      "Internship Duration",
+      "Stipend Details",
+      "Reporting Manager"
+    ]
+  },
+
+  "job_agreement": {
+    "title": "Job Contract Agreement",
+    "shortDescription": "Legally binding employment agreement.",
+    "longDescription": "A Job Contract Agreement defines the legal relationship between employer and employee, including duties, compensation, confidentiality, and termination clauses.",
+    "sections": [
+      "Employer & Employee Details",
+      "Employment Terms",
+      "Salary & Benefits",
+      "Confidentiality Clause",
+      "Termination Conditions"
+    ]
+  },
+
+  "rent_agreement": {
+    "title": "Rent Agreement",
+    "shortDescription": "Legal agreement between owner and tenant.",
+    "longDescription": "A Rent Agreement outlines the terms and conditions under which a property is rented, including rent amount, duration, and responsibilities of both parties.",
+    "sections": [
+      "Owner Details",
+      "Tenant Details",
+      "Property Information",
+      "Rent Amount & Duration",
+      "Security Deposit & Terms"
+    ]
+  },
+
+  "nda": {
+    "title": "Non-Disclosure Agreement (NDA)",
+    "shortDescription": "Protects confidential information.",
+    "longDescription": "A Non-Disclosure Agreement is a legal contract that ensures sensitive information shared between parties remains confidential.",
+    "sections": [
+      "Disclosing Party",
+      "Receiving Party",
+      "Confidential Information",
+      "Duration of NDA",
+      "Legal Obligations"
+    ]
+  }
+}
