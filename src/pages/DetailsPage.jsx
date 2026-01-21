@@ -1,5 +1,5 @@
 import { useParams, useNavigate } from "react-router-dom";
-import contractDetails from "../const/contractDetails.json"
+import contractDetails from "../const/contractDetails.json";
 
 function DetailsPage() {
     const { type } = useParams();
@@ -15,21 +15,19 @@ function DetailsPage() {
         <div className="p-6 flex min-h-screen">
 
             {/* Left section */}
-            <div className="max-w-xl">
+            <div className="max-w-xl whitespace-pre-line">
                 <h1 className="text-2xl font-bold mb-2">
                     {details.title}
                 </h1>
 
                 <p className="text-gray-600 mb-4">
-                    {details.longDescription}
+                    {details.description}
                 </p>
 
-                <h2 className="font-semibold mb-2">Includes:</h2>
-                <ul className="list-disc pl-5 space-y-1 text-gray-700">
-                    {details.sections.map((section, index) => (
-                        <li key={index}>{section}</li>
-                    ))}
-                </ul>
+                {/* Contract preview */}
+                <div className="bg-gray-50 p-4 rounded shadow-inner text-sm">
+                    {details.preview}
+                </div>
             </div>
 
             {/* Next button */}
